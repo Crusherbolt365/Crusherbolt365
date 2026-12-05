@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1560" width="1200" height="1560" role="img" aria-label="Pokédex binder — project collection">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8a8a"/>
+      <stop offset="18%" stop-color="#ffb86b"/>
+      <stop offset="36%" stop-color="#f9e784"/>
+      <stop offset="54%" stop-color="#8ef0b3"/>
+      <stop offset="72%" stop-color="#7dd3fc"/>
+      <stop offset="88%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14102e"/>
+      <stop offset="8%" stop-color="#1b1640"/>
+      <stop offset="100%" stop-color="#120d2b"/>
+    </linearGradient>
+    <linearGradient id="miniArt1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#312e81"/><stop offset="100%" stop-color="#0ea5e9"/></linearGradient>
+    <linearGradient id="miniArt2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c2d12"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="miniArt3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#831843"/><stop offset="100%" stop-color="#f472b6"/></linearGradient>
+    <linearGradient id="miniArt4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#064e3b"/><stop offset="100%" stop-color="#34d399"/></linearGradient>
+    <linearGradient id="miniArt5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e3a8a"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient>
+    <linearGradient id="miniArt6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4a044e"/><stop offset="100%" stop-color="#c084fc"/></linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .twinkle { animation: tw 2.8s ease-in-out infinite; }
+      @keyframes tw { 0%,100% { opacity: .3; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <!-- Binder page -->
+  <rect x="4" y="4" width="1192" height="1552" rx="30" fill="url(#page)"/>
+  <rect x="4" y="4" width="1192" height="1552" rx="30" fill="none" stroke="url(#rainbow)" stroke-width="4"/>
+  <!-- Ring holes -->
+  <circle cx="52" cy="300" r="20" fill="#0b0820" stroke="#475569" stroke-width="4"/>
+  <circle cx="52" cy="780" r="20" fill="#0b0820" stroke="#475569" stroke-width="4"/>
+  <circle cx="52" cy="1260" r="20" fill="#0b0820" stroke="#475569" stroke-width="4"/>
+
+  <text x="640" y="84" class="t" font-size="44" font-weight="800" text-anchor="middle" fill="url(#rainbow)">POKÉDEX BINDER</text>
+  <text x="640" y="122" class="t" font-size="19" letter-spacing="3" text-anchor="middle" fill="#e9d5ff" font-weight="600">PROJECT COLLECTION · RAINBOW RARE SET</text>
+
+  <!-- Card 1: Damoqles -->
+  <g>
+    <rect x="110" y="160" width="500" height="420" rx="22" fill="#0b0820" stroke="url(#rainbow)" stroke-width="4"/>
+    <text x="140" y="205" class="t" font-size="16" fill="#fde68a" font-weight="700">№ 001 · RAINBOW RARE ★</text>
+    <text x="140" y="250" class="t" font-size="34" fill="#ffffff" font-weight="800">Damoqles</text>
+    <text x="580" y="250" class="t" font-size="24" fill="#fda4af" font-weight="800" text-anchor="end">1000+ DAU</text>
+    <rect x="140" y="268" width="440" height="110" rx="10" fill="url(#miniArt1)"/>
+    <text x="360" y="330" class="t" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">📈 GAMMA · COT · TRADER TOOLS</text>
+    <text x="140" y="416" class="t" font-size="17" fill="#cbd5e1">Market-intelligence platform built over two years.</text>
+    <text x="140" y="442" class="t" font-size="17" fill="#cbd5e1">Public product AROT: GEX signals validated</text>
+    <text x="140" y="468" class="t" font-size="17" fill="#cbd5e1">against history before they reach execution.</text>
+    <text x="140" y="512" class="t" font-size="15" fill="#7dd3fc" font-weight="600">TYPE: FINANCE / DATA · damoqles.live</text>
+    <text x="140" y="544" class="t" font-size="15" fill="#94a3b8">React · TypeScript · Supabase · Python pipelines</text>
+  </g>
+
+  <!-- Card 2: Career Quest -->
+  <g>
+    <rect x="640" y="160" width="500" height="420" rx="22" fill="#0b0820" stroke="url(#rainbow)" stroke-width="4"/>
+    <text x="670" y="205" class="t" font-size="16" fill="#fde68a" font-weight="700">№ 002 · ULTRA RARE ★</text>
+    <text x="670" y="250" class="t" font-size="34" fill="#ffffff" font-weight="800">Career Quest</text>
+    <text x="1110" y="250" class="t" font-size="24" fill="#fda4af" font-weight="800" text-anchor="end">ML</text>
+    <rect x="670" y="268" width="440" height="110" rx="10" fill="url(#miniArt2)"/>
+    <text x="890" y="330" class="t" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">🧭 LEARNING-PATH RECOMMENDER</text>
+    <text x="670" y="416" class="t" font-size="17" fill="#cbd5e1">Hybrid ML system recommending courses and</text>
+    <text x="670" y="442" class="t" font-size="17" fill="#cbd5e1">career paths, with generative-AI summaries</text>
+    <text x="670" y="468" class="t" font-size="17" fill="#cbd5e1">that explain every recommendation.</text>
+    <text x="670" y="512" class="t" font-size="15" fill="#fbbf24" font-weight="600">TYPE: AI / RECOMMENDER</text>
+    <text x="670" y="544" class="t" font-size="15" fill="#94a3b8">Flask · Scikit-learn · Gemini API</text>
+  </g>
+
+  <!-- Card 3: Aerion -->
+  <g>
+    <rect x="110" y="620" width="500" height="420" rx="22" fill="#0b0820" stroke="url(#rainbow)" stroke-width="4"/>
+    <text x="140" y="665" class="t" font-size="16" fill="#fde68a" font-weight="700">№ 003 · ULTRA RARE ★</text>
+    <text x="140" y="710" class="t" font-size="34" fill="#ffffff" font-weight="800">Aerion</text>
+    <text x="580" y="710" class="t" font-size="24" fill="#fda4af" font-weight="800" text-anchor="end">25k+ imgs</text>
+    <rect x="140" y="728" width="440" height="110" rx="10" fill="url(#miniArt3)"/>
+    <text x="360" y="790" class="t" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">🩺 AI HEALTH ASSISTANT</text>
+    <text x="140" y="876" class="t" font-size="17" fill="#cbd5e1">Multimodal medical-assistant prototype:</text>
+    <text x="140" y="902" class="t" font-size="17" fill="#cbd5e1">vision-language models over 25,000+ medical</text>
+    <text x="140" y="928" class="t" font-size="17" fill="#cbd5e1">images with conversational guidance.</text>
+    <text x="140" y="972" class="t" font-size="15" fill="#f472b6" font-weight="600">TYPE: AI / VISION</text>
+    <text x="140" y="1004" class="t" font-size="15" fill="#94a3b8">Python · PyTorch · Next.js</text>
+  </g>
+
+  <!-- Card 4: VOXIDE -->
+  <g>
+    <rect x="640" y="620" width="500" height="420" rx="22" fill="#0b0820" stroke="url(#rainbow)" stroke-width="4"/>
+    <text x="670" y="665" class="t" font-size="16" fill="#fde68a" font-weight="700">№ 004 · ULTRA RARE ★</text>
+    <text x="670" y="710" class="t" font-size="34" fill="#ffffff" font-weight="800">VOXIDE</text>
+    <text x="1110" y="710" class="t" font-size="24" fill="#fda4af" font-weight="800" text-anchor="end">IDE</text>
+    <rect x="670" y="728" width="440" height="110" rx="10" fill="url(#miniArt4)"/>
+    <text x="890" y="790" class="t" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">🎙️ VISION CODE EDITOR</text>
+    <text x="670" y="876" class="t" font-size="17" fill="#cbd5e1">Web IDE driven by voice commands, visual</text>
+    <text x="670" y="902" class="t" font-size="17" fill="#cbd5e1">input and real-time AI coding assistance —</text>
+    <text x="670" y="928" class="t" font-size="17" fill="#cbd5e1">hands-free development workflows.</text>
+    <text x="670" y="972" class="t" font-size="15" fill="#34d399" font-weight="600">TYPE: DEV TOOL / AI</text>
+    <text x="670" y="1004" class="t" font-size="15" fill="#94a3b8">TypeScript · React · WebRTC · Gemini</text>
+  </g>
+
+  <!-- Card 5: AWS Pipeline -->
+  <g>
+    <rect x="110" y="1080" width="500" height="420" rx="22" fill="#0b0820" stroke="url(#rainbow)" stroke-width="4"/>
+    <text x="140" y="1125" class="t" font-size="16" fill="#fde68a" font-weight="700">№ 005 · ULTRA RARE ★</text>
+    <text x="140" y="1170" class="t" font-size="34" fill="#ffffff" font-weight="800">AWS Pipeline</text>
+    <text x="580" y="1170" class="t" font-size="24" fill="#fda4af" font-weight="800" text-anchor="end">☁️</text>
+    <rect x="140" y="1188" width="440" height="110" rx="10" fill="url(#miniArt5)"/>
+    <text x="360" y="1250" class="t" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">☁️ DATA CLASSIFICATION PIPELINE</text>
+    <text x="140" y="1336" class="t" font-size="17" fill="#cbd5e1">Serverless cloud pipeline classifying and</text>
+    <text x="140" y="1362" class="t" font-size="17" fill="#cbd5e1">routing data at scale — Lambda processing,</text>
+    <text x="140" y="1388" class="t" font-size="17" fill="#cbd5e1">S3 storage, infrastructure as code.</text>
+    <text x="140" y="1432" class="t" font-size="15" fill="#60a5fa" font-weight="600">TYPE: CLOUD / DATA</text>
+    <text x="140" y="1464" class="t" font-size="15" fill="#94a3b8">AWS Lambda · S3 · Python · Bicep (Azure)</text>
+  </g>
+
+  <!-- Card 6: Games -->
+  <g>
+    <rect x="640" y="1080" width="500" height="420" rx="22" fill="#0b0820" stroke="url(#rainbow)" stroke-width="4"/>
+    <text x="670" y="1125" class="t" font-size="16" fill="#fde68a" font-weight="700">№ 006 · SECRET RARE ★</text>
+    <text x="670" y="1170" class="t" font-size="34" fill="#ffffff" font-weight="800">Godot Games</text>
+    <text x="1110" y="1170" class="t" font-size="24" fill="#fda4af" font-weight="800" text-anchor="end">🎮</text>
+    <rect x="670" y="1188" width="440" height="110" rx="10" fill="url(#miniArt6)"/>
+    <text x="890" y="1250" class="t" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">👑 PHRONESIS · THE CROWN'S HEART</text>
+    <text x="670" y="1336" class="t" font-size="17" fill="#cbd5e1">Original grand-strategy and romance-simulator</text>
+    <text x="670" y="1362" class="t" font-size="17" fill="#cbd5e1">games in Godot 4 — economy, diplomacy and</text>
+    <text x="670" y="1388" class="t" font-size="17" fill="#cbd5e1">estate systems shipped as playable builds.</text>
+    <text x="670" y="1432" class="t" font-size="15" fill="#c084fc" font-weight="600">TYPE: GAME SYSTEMS</text>
+    <text x="670" y="1464" class="t" font-size="15" fill="#94a3b8">Godot 4 · GDScript · C++17 / OpenGL</text>
+  </g>
+
+  <circle cx="200" cy="90" r="3" fill="#fff" class="twinkle"/>
+  <circle cx="1050" cy="140" r="2.5" fill="#fff" class="twinkle"/>
+</svg>
