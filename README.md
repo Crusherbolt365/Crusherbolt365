@@ -48,38 +48,21 @@
 
 ---
 
-## 📖 Pokédex — Featured Projects
+## 📖 Pokédex Binder — Project Collection
 
-### № 001 · Damoqles — Market Intelligence Platform
-*Rainbow Rare · in active service*
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/pokedex-binder.svg" alt="Pokédex binder — project collection" width="100%" />
+</p>
 
-My privately held platform, built over two years. Its public product is **AROT** — gamma exposure, COT reports, gold forecasts and trader tools serving **1,000+ daily active users**.
-
-- **Live:** [damoqles.live](https://www.damoqles.live) · [Developer page](https://www.damoqles.live/developer)
-- **Stack:** React, TypeScript, Supabase, Vercel, GitHub Actions, Python data pipelines
-- **Work:** options-chain ingestion → validated GEX signals, CFTC COT pipelines, SEO architecture, automation
-
-### № 002 · Career Quest — Course & Career Recommender
-Hybrid ML recommendation system for learning paths, with generative-AI summarization.
-**Stack:** Flask, Scikit-learn, Gemini API
-
-### № 003 · Aerion — AI Health Assistant
-Multimodal medical-assistant prototype: vision-language models over 25,000+ medical images with conversational guidance.
-**Stack:** Python, PyTorch, Next.js · [Repository](https://github.com/Crusherbolt/AI-DOCTOR-)
-
-### № 004 · VOXIDE — Vision Code Editor
-Web IDE driven by voice commands, visual input and real-time AI coding assistance.
-**Stack:** TypeScript, React, Web Speech API, Gemini, WebRTC · [Repository](https://github.com/Crusherbolt/VOXIDE--Vision-Code-Editor)
-
-### № 005 · AWS Data Classification Pipeline
-Cloud pipeline classifying and routing data at scale with serverless processing.
-**Stack:** AWS Lambda, S3, Python, IaC (Bicep on Azure for Damoqles infra)
-
-### № 006 · PHRONESIS & The Crown's Heart — Godot Games
-Original grand-strategy and romance-simulator games built in Godot 4 — full systems (economy, diplomacy, estate management) shipped as playable builds.
-
-### № 000 · Sonic VPN — The Starter Pokémon
-Built my first app at 14: [Sonic VPN](https://apkpure.net/sonic-vpn/com.vpn.sonic) — 10,000+ downloads. Every evolution since started here.
+| № | Card | Rarity | Links |
+|---|---|---|---|
+| 001 | **Damoqles** — market-intelligence platform (AROT, 1,000+ DAU) | Rainbow Rare ★ | [damoqles.live](https://www.damoqles.live) · [Developer page](https://www.damoqles.live/developer) |
+| 002 | **Career Quest** — ML course & career recommender | Ultra Rare ★ | Flask · Scikit-learn · Gemini |
+| 003 | **Aerion** — AI health assistant (25k+ medical images) | Ultra Rare ★ | [Repository](https://github.com/Crusherbolt/AI-DOCTOR-) |
+| 004 | **VOXIDE** — vision & voice code editor | Ultra Rare ★ | [Repository](https://github.com/Crusherbolt/VOXIDE--Vision-Code-Editor) |
+| 005 | **AWS Pipeline** — serverless data classification | Ultra Rare ★ | AWS Lambda · S3 · Bicep |
+| 006 | **Godot Games** — PHRONESIS & The Crown's Heart | Secret Rare ★ | Godot 4 · playable builds |
+| 000 | **Sonic VPN** — starter Pokémon, built at 14 (10,000+ downloads) | Common | [APKPure](https://apkpure.net/sonic-vpn/com.vpn.sonic) |
 
 ---
 
