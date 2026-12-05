@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Vidhan Gupta — Rainbow Rare Edition">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8a8a"/>
+      <stop offset="18%" stop-color="#ffb86b"/>
+      <stop offset="36%" stop-color="#f9e784"/>
+      <stop offset="54%" stop-color="#8ef0b3"/>
+      <stop offset="72%" stop-color="#7dd3fc"/>
+      <stop offset="88%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171233"/>
+      <stop offset="100%" stop-color="#0b0820"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .twinkle { animation: tw 2.6s ease-in-out infinite; }
+      .twinkle2 { animation: tw 3.4s ease-in-out infinite 0.8s; }
+      @keyframes tw { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="1192" height="212" rx="26" fill="url(#bg)"/>
+  <rect x="4" y="4" width="1192" height="212" rx="26" fill="none" stroke="url(#rainbow)" stroke-width="4"/>
+  <circle cx="90" cy="60" r="3" fill="#fff" class="twinkle"/>
+  <circle cx="180" cy="160" r="2.4" fill="#fff" class="twinkle2"/>
+  <circle cx="1080" cy="55" r="3" fill="#fff" class="twinkle2"/>
+  <circle cx="990" cy="165" r="2.4" fill="#fff" class="twinkle"/>
+  <text x="600" y="105" class="t" font-size="64" font-weight="800" text-anchor="middle" fill="url(#rainbow)">Vidhan Gupta</text>
+  <text x="600" y="152" class="t" font-size="21" letter-spacing="4" text-anchor="middle" fill="#e9d5ff" font-weight="600">RAINBOW RARE EDITION · CLOUD · AI · FINANCE · FULL-STACK</text>
+  <text x="600" y="186" class="t" font-size="16" letter-spacing="2" text-anchor="middle" fill="#94a3b8">STAGE 2 ENGINEER · HP 847 · VIT BHOPAL '27</text>
+</svg>
