@@ -48,35 +48,64 @@
 
 ---
 
-## 📖 Pokédex Binder — Project Collection
+## 📖 Pokédex — Project Cards
+
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/card-damoqles.svg" alt="Damoqles card" width="380" />
+<br /><b>№ 001 · Damoqles</b> — <a href="https://www.damoqles.live">damoqles.live</a> · <a href="https://www.damoqles.live/developer">Developer page</a>
+</td>
+<td align="center" width="50%">
+<img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/card-career-quest.svg" alt="Career Quest card" width="380" />
+<br /><b>№ 002 · Career Quest</b> — Flask · Scikit-learn · Gemini
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/card-aerion.svg" alt="Aerion card" width="380" />
+<br /><b>№ 003 · Aerion</b> — <a href="https://github.com/Crusherbolt/AI-DOCTOR-">Repository</a>
+</td>
+<td align="center" width="50%">
+<img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/card-voxide.svg" alt="VOXIDE card" width="380" />
+<br /><b>№ 004 · VOXIDE</b> — <a href="https://github.com/Crusherbolt/VOXIDE--Vision-Code-Editor">Repository</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/card-aws-pipeline.svg" alt="AWS Pipeline card" width="380" />
+<br /><b>№ 005 · AWS Pipeline</b> — Lambda · S3 · Bicep
+</td>
+<td align="center" width="50%">
+<img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/card-godot-games.svg" alt="Godot Games card" width="380" />
+<br /><b>№ 006 · Godot Games</b> — PHRONESIS · The Crown's Heart
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/pokedex-binder.svg" alt="Pokédex binder — project collection" width="100%" />
+<img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/card-sonic-vpn.svg" alt="Sonic VPN card" width="380" />
+<br /><b>№ 000 · Sonic VPN</b> — the starter Pokémon · <a href="https://apkpure.net/sonic-vpn/com.vpn.sonic">APKPure</a>
 </p>
-
-| № | Card | Rarity | Links |
-|---|---|---|---|
-| 001 | **Damoqles** — market-intelligence platform (AROT, 1,000+ DAU) | Rainbow Rare ★ | [damoqles.live](https://www.damoqles.live) · [Developer page](https://www.damoqles.live/developer) |
-| 002 | **Career Quest** — ML course & career recommender | Ultra Rare ★ | Flask · Scikit-learn · Gemini |
-| 003 | **Aerion** — AI health assistant (25k+ medical images) | Ultra Rare ★ | [Repository](https://github.com/Crusherbolt/AI-DOCTOR-) |
-| 004 | **VOXIDE** — vision & voice code editor | Ultra Rare ★ | [Repository](https://github.com/Crusherbolt/VOXIDE--Vision-Code-Editor) |
-| 005 | **AWS Pipeline** — serverless data classification | Ultra Rare ★ | AWS Lambda · S3 · Bicep |
-| 006 | **Godot Games** — PHRONESIS & The Crown's Heart | Secret Rare ★ | Godot 4 · playable builds |
-| 000 | **Sonic VPN** — starter Pokémon, built at 14 (10,000+ downloads) | Common | [APKPure](https://apkpure.net/sonic-vpn/com.vpn.sonic) |
 
 ---
 
 ## 🏅 Gym Badges — Certifications
 
-| Badge | Issuer | Year |
-|---|---|---|
-| AWS Certified Solutions Architect — Associate | Amazon Web Services | 2025 |
-| Oracle Cloud Infrastructure DevOps Professional | Oracle | 2025 |
-| Oracle Cloud Infrastructure Data Science Professional | Oracle | 2025 |
-| Fundamentals of Deep Learning | NVIDIA | 2025 |
-| Fundamentals of Accelerated Computing with CUDA C/C++ | NVIDIA | 2025 |
-| Google IT Support Certificate | Google | 2026 |
-| Applied Machine Learning in Python | University of Michigan | 2024 |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Crusherbolt365/Crusherbolt365/main/assets/gym-badges.svg" alt="Gym badges" width="100%" />
+</p>
+
+| Badge | Certification | Issuer | Year |
+|---|---|---|---|
+| ☁️ Boulder | AWS Certified Solutions Architect — Associate | Amazon Web Services | 2025 |
+| ⚙️ Cascade | Oracle Cloud Infrastructure DevOps Professional | Oracle | 2025 |
+| ⚡ Thunder | Fundamentals of Deep Learning | NVIDIA | 2025 |
+| 🌈 Rainbow | Google IT Support Certificate | Google | 2026 |
+| 🧠 Soul | Applied Machine Learning in Python | University of Michigan | 2024 |
+| 📊 Marsh | Oracle Cloud Infrastructure Data Science Professional | Oracle | 2025 |
+| 🔥 Volcano | Fundamentals of Accelerated Computing with CUDA C/C++ | NVIDIA | 2025 |
+| 🎓 Earth | B.Tech CSE (Cloud Computing & Automation), CGPA 8.47 | VIT Bhopal | 2027 |
 
 ---
 
