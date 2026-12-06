@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Gym badges — certifications">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff8a8a"/><stop offset="18%" stop-color="#ffb86b"/><stop offset="36%" stop-color="#f9e784"/><stop offset="54%" stop-color="#8ef0b3"/><stop offset="72%" stop-color="#7dd3fc"/><stop offset="88%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#f9a8d4"/></linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#171233"/><stop offset="100%" stop-color="#0b0820"/></linearGradient>
+    <style>.t { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }</style>
+  </defs>
+  <rect x="4" y="4" width="1192" height="552" rx="30" fill="url(#page)"/>
+  <rect x="4" y="4" width="1192" height="552" rx="30" fill="none" stroke="url(#rainbow)" stroke-width="4"/>
+  <text x="600" y="80" class="t" font-size="42" font-weight="800" text-anchor="middle" fill="url(#rainbow)">GYM BADGES</text>
+  <text x="600" y="118" class="t" font-size="18" letter-spacing="3" text-anchor="middle" fill="#e9d5ff" font-weight="600">EIGHT BADGES · LEAGUE QUALIFIED</text>
+
+  <g class="t">
+    <circle cx="165" cy="250" r="62" fill="#0b0820" stroke="#f59e0b" stroke-width="5"/>
+    <circle cx="165" cy="250" r="48" fill="#f59e0b" opacity="0.18"/>
+    <text x="165" y="266" font-size="44" text-anchor="middle">☁</text>
+    <text x="165" y="342" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Boulder Badge</text>
+    <text x="165" y="366" font-size="14.5" fill="#94a3b8" text-anchor="middle">AWS SA Associate</text>
+  </g>
+  <g class="t">
+    <circle cx="455" cy="250" r="62" fill="#0b0820" stroke="#38bdf8" stroke-width="5"/>
+    <circle cx="455" cy="250" r="48" fill="#38bdf8" opacity="0.18"/>
+    <text x="455" y="266" font-size="44" text-anchor="middle">⚙</text>
+    <text x="455" y="342" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Cascade Badge</text>
+    <text x="455" y="366" font-size="14.5" fill="#94a3b8" text-anchor="middle">Oracle DevOps Pro</text>
+  </g>
+  <g class="t">
+    <circle cx="745" cy="250" r="62" fill="#0b0820" stroke="#fde047" stroke-width="5"/>
+    <circle cx="745" cy="250" r="48" fill="#fde047" opacity="0.18"/>
+    <text x="745" y="266" font-size="44" text-anchor="middle">⚡</text>
+    <text x="745" y="342" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Thunder Badge</text>
+    <text x="745" y="366" font-size="14.5" fill="#94a3b8" text-anchor="middle">NVIDIA Deep Learning</text>
+  </g>
+  <g class="t">
+    <circle cx="1035" cy="250" r="62" fill="#0b0820" stroke="#f472b6" stroke-width="5"/>
+    <circle cx="1035" cy="250" r="48" fill="#f472b6" opacity="0.18"/>
+    <text x="1035" y="266" font-size="44" text-anchor="middle">🌈</text>
+    <text x="1035" y="342" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Rainbow Badge</text>
+    <text x="1035" y="366" font-size="14.5" fill="#94a3b8" text-anchor="middle">Google IT Support</text>
+  </g>
+  <g class="t">
+    <circle cx="165" cy="440" r="62" fill="#0b0820" stroke="#c084fc" stroke-width="5"/>
+    <circle cx="165" cy="440" r="48" fill="#c084fc" opacity="0.18"/>
+    <text x="165" y="456" font-size="44" text-anchor="middle">🧠</text>
+    <text x="165" y="532" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Soul Badge</text>
+    <text x="165" y="556" font-size="14.5" fill="#94a3b8" text-anchor="middle">Michigan ML in Python</text>
+  </g>
+  <g class="t">
+    <circle cx="455" cy="440" r="62" fill="#0b0820" stroke="#34d399" stroke-width="5"/>
+    <circle cx="455" cy="440" r="48" fill="#34d399" opacity="0.18"/>
+    <text x="455" y="456" font-size="44" text-anchor="middle">📊</text>
+    <text x="455" y="532" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Marsh Badge</text>
+    <text x="455" y="556" font-size="14.5" fill="#94a3b8" text-anchor="middle">Oracle Data Science Pro</text>
+  </g>
+  <g class="t">
+    <circle cx="745" cy="440" r="62" fill="#0b0820" stroke="#fb7185" stroke-width="5"/>
+    <circle cx="745" cy="440" r="48" fill="#fb7185" opacity="0.18"/>
+    <text x="745" y="456" font-size="44" text-anchor="middle">🔥</text>
+    <text x="745" y="532" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Volcano Badge</text>
+    <text x="745" y="556" font-size="14.5" fill="#94a3b8" text-anchor="middle">NVIDIA CUDA C/C++</text>
+  </g>
+  <g class="t">
+    <circle cx="1035" cy="440" r="62" fill="#0b0820" stroke="#a3e635" stroke-width="5"/>
+    <circle cx="1035" cy="440" r="48" fill="#a3e635" opacity="0.18"/>
+    <text x="1035" y="456" font-size="44" text-anchor="middle">🎓</text>
+    <text x="1035" y="532" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Earth Badge</text>
+    <text x="1035" y="556" font-size="14.5" fill="#94a3b8" text-anchor="middle">VIT CSE '27 · CGPA 8.47</text>
+  </g>
+</svg>

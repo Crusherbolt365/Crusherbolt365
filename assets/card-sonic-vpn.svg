@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 880" width="630" height="880" role="img" aria-label="Sonic VPN card">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff8a8a"/><stop offset="18%" stop-color="#ffb86b"/><stop offset="36%" stop-color="#f9e784"/><stop offset="54%" stop-color="#8ef0b3"/><stop offset="72%" stop-color="#7dd3fc"/><stop offset="88%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#f9a8d4"/></linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#083344"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="45%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity="0.32"/><stop offset="55%" stop-color="#fff" stop-opacity="0"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#171233"/><stop offset="100%" stop-color="#0b0820"/></linearGradient>
+    <clipPath id="cardClip"><rect x="6" y="6" width="618" height="868" rx="34"/></clipPath>
+    <clipPath id="artClip"><rect x="48" y="150" width="534" height="300" rx="14"/></clipPath>
+    <style>.t { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; } .shineMove { animation: sweep 5.5s ease-in-out infinite; } @keyframes sweep { 0% { transform: translateX(-700px); } 55% { transform: translateX(700px); } 100% { transform: translateX(700px); } } .twinkle { animation: tw 2.6s ease-in-out infinite; } @keyframes tw { 0%,100% { opacity: .3; } 50% { opacity: 1; } }</style>
+  </defs>
+  <rect x="3" y="3" width="624" height="874" rx="38" fill="url(#rainbow)"/>
+  <rect x="14" y="14" width="602" height="852" rx="30" fill="url(#panel)"/>
+  <g clip-path="url(#cardClip)" class="t">
+    <text x="48" y="62" font-size="17" letter-spacing="3" fill="#e9d5ff" font-weight="600">BASIC · STARTER</text>
+    <text x="582" y="62" font-size="17" letter-spacing="2" fill="#fde68a" font-weight="700" text-anchor="end">COMMON ★</text>
+    <text x="48" y="122" font-size="46" font-weight="800" fill="#ffffff">Sonic VPN</text>
+    <text x="582" y="122" font-size="30" font-weight="800" fill="#fda4af" text-anchor="end">10k+ DL</text>
+    <g clip-path="url(#artClip)">
+      <rect x="48" y="150" width="534" height="300" fill="url(#art)"/>
+      <path d="M315 190 L420 230 V320 C420 390 375 425 315 445 C255 425 210 390 210 320 V230 Z" fill="#164e63"/>
+      <path d="M315 190 L420 230 V320 C420 390 375 425 315 445 C255 425 210 390 210 320 V230 Z" fill="none" stroke="#67e8f9" stroke-width="5"/>
+      <path d="M270 315 l32 32 l62 -68" fill="none" stroke="#a5f3fc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M120 250 a60 60 0 0 1 40 -35 M510 250 a60 60 0 0 0 -40 -35" stroke="#67e8f9" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <circle cx="150" cy="200" r="3" fill="#fff" class="twinkle"/><circle cx="490" cy="200" r="3" fill="#fff" class="twinkle"/>
+      <rect x="48" y="150" width="534" height="300" fill="url(#rainbow)" opacity="0.13"/>
+      <rect x="48" y="150" width="534" height="300" fill="url(#shine)" class="shineMove"/>
+    </g>
+    <rect x="48" y="150" width="534" height="300" rx="14" fill="none" stroke="url(#rainbow)" stroke-width="3"/>
+    <rect x="62" y="404" width="330" height="32" rx="16" fill="#0b0820" opacity="0.82"/>
+    <text x="78" y="426" font-size="15" letter-spacing="1.5" fill="#e9d5ff" font-weight="600">THE STARTER POKÉMON · AGE 14</text>
+    <rect x="48" y="466" width="534" height="34" rx="8" fill="#ffffff" opacity="0.08"/>
+    <text x="315" y="489" font-size="15" letter-spacing="1" fill="#f5d0fe" text-anchor="middle" font-weight="600">NO. 000 · ANDROID / NETWORKING</text>
+    <text x="48" y="540" font-size="16" letter-spacing="2" fill="#fda4af" font-weight="700">ABILITY</text>
+    <text x="160" y="540" font-size="20" fill="#ffffff" font-weight="700">First Build</text>
+    <text x="48" y="568" font-size="15.5" fill="#cbd5e1">Built at 14 and shipped to 10,000+</text><text x="48" y="590" font-size="15.5" fill="#cbd5e1">downloads. Every evolution started here.</text>
+    <circle cx="66" cy="630" r="11" fill="#22d3ee"/><text x="106" y="638" font-size="20" fill="#ffffff" font-weight="700">Encrypted Tunnel</text><text x="582" y="638" font-size="22" fill="#ffffff" font-weight="800" text-anchor="end">60</text><circle cx="66" cy="672" r="11" fill="#fbbf24"/><text x="106" y="680" font-size="20" fill="#ffffff" font-weight="700">Speed Boost</text><text x="582" y="680" font-size="22" fill="#ffffff" font-weight="800" text-anchor="end">40</text>
+    <line x1="48" y1="792" x2="582" y2="792" stroke="#ffffff" stroke-opacity="0.2"/>
+    <text x="48" y="820" font-size="15" fill="#cbd5e1">WEAKNESS <tspan fill="#ffffff" font-weight="700">—</tspan></text>
+    <text x="250" y="820" font-size="15" fill="#cbd5e1">RESISTANCE <tspan fill="#ffffff" font-weight="700">SLOW NETWORKS −30</tspan></text>
+    <text x="582" y="820" font-size="15" fill="#cbd5e1" text-anchor="end">RETREAT <tspan fill="#ffffff" font-weight="700">●</tspan></text>
+    <text x="48" y="852" font-size="13.5" fill="#94a3b8">Illus. Damoqles Studio</text>
+    <text x="582" y="852" font-size="13.5" fill="#94a3b8" text-anchor="end">VG-000 ★</text>
+    <rect x="0" y="0" width="630" height="880" fill="url(#shine)" class="shineMove" opacity="0.55"/>
+  </g>
+</svg>

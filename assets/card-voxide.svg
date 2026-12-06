@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 880" width="630" height="880" role="img" aria-label="VOXIDE card">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ff8a8a"/><stop offset="18%" stop-color="#ffb86b"/><stop offset="36%" stop-color="#f9e784"/><stop offset="54%" stop-color="#8ef0b3"/><stop offset="72%" stop-color="#7dd3fc"/><stop offset="88%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#f9a8d4"/></linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#022c22"/><stop offset="100%" stop-color="#34d399"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="45%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity="0.32"/><stop offset="55%" stop-color="#fff" stop-opacity="0"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#171233"/><stop offset="100%" stop-color="#0b0820"/></linearGradient>
+    <clipPath id="cardClip"><rect x="6" y="6" width="618" height="868" rx="34"/></clipPath>
+    <clipPath id="artClip"><rect x="48" y="150" width="534" height="300" rx="14"/></clipPath>
+    <style>.t { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; } .shineMove { animation: sweep 5.5s ease-in-out infinite; } @keyframes sweep { 0% { transform: translateX(-700px); } 55% { transform: translateX(700px); } 100% { transform: translateX(700px); } } .twinkle { animation: tw 2.6s ease-in-out infinite; } @keyframes tw { 0%,100% { opacity: .3; } 50% { opacity: 1; } }</style>
+  </defs>
+  <rect x="3" y="3" width="624" height="874" rx="38" fill="url(#rainbow)"/>
+  <rect x="14" y="14" width="602" height="852" rx="30" fill="url(#panel)"/>
+  <g clip-path="url(#cardClip)" class="t">
+    <text x="48" y="62" font-size="17" letter-spacing="3" fill="#e9d5ff" font-weight="600">STAGE 1 · DEV TOOL</text>
+    <text x="582" y="62" font-size="17" letter-spacing="2" fill="#fde68a" font-weight="700" text-anchor="end">ULTRA RARE ★</text>
+    <text x="48" y="122" font-size="46" font-weight="800" fill="#ffffff">VOXIDE</text>
+    <text x="582" y="122" font-size="30" font-weight="800" fill="#fda4af" text-anchor="end">IDE</text>
+    <g clip-path="url(#artClip)">
+      <rect x="48" y="150" width="534" height="300" fill="url(#art)"/>
+      <rect x="130" y="190" width="370" height="220" rx="14" fill="#0b0820" opacity="0.85"/>
+      <circle cx="160" cy="218" r="8" fill="#f87171"/><circle cx="188" cy="218" r="8" fill="#fbbf24"/><circle cx="216" cy="218" r="8" fill="#34d399"/>
+      <text x="160" y="280" font-size="26" fill="#7dd3fc" font-family="monospace">function build() {</text>
+      <text x="185" y="318" font-size="26" fill="#f9a8d4" font-family="monospace">return ship(it);</text>
+      <text x="160" y="356" font-size="26" fill="#7dd3fc" font-family="monospace">}</text>
+      <circle cx="510" cy="390" r="26" fill="#fde68a"/><rect x="502" y="372" width="16" height="30" rx="8" fill="#92400e"/>
+      <circle cx="120" cy="180" r="3" fill="#fff" class="twinkle"/>
+      <rect x="48" y="150" width="534" height="300" fill="url(#rainbow)" opacity="0.13"/>
+      <rect x="48" y="150" width="534" height="300" fill="url(#shine)" class="shineMove"/>
+    </g>
+    <rect x="48" y="150" width="534" height="300" rx="14" fill="none" stroke="url(#rainbow)" stroke-width="3"/>
+    <rect x="62" y="404" width="330" height="32" rx="16" fill="#0b0820" opacity="0.82"/>
+    <text x="78" y="426" font-size="15" letter-spacing="1.5" fill="#e9d5ff" font-weight="600">VISION CODE EDITOR</text>
+    <rect x="48" y="466" width="534" height="34" rx="8" fill="#ffffff" opacity="0.08"/>
+    <text x="315" y="489" font-size="15" letter-spacing="1" fill="#f5d0fe" text-anchor="middle" font-weight="600">NO. 004 · DEV TOOL / AI</text>
+    <text x="48" y="540" font-size="16" letter-spacing="2" fill="#fda4af" font-weight="700">ABILITY</text>
+    <text x="160" y="540" font-size="20" fill="#ffffff" font-weight="700">Hands-Free Coding</text>
+    <text x="48" y="568" font-size="15.5" fill="#cbd5e1">Voice commands and visual input drive the</text><text x="48" y="590" font-size="15.5" fill="#cbd5e1">editor while AI assists in real time.</text>
+    <circle cx="66" cy="630" r="11" fill="#34d399"/><circle cx="92" cy="630" r="11" fill="#34d399"/><text x="132" y="638" font-size="20" fill="#ffffff" font-weight="700">Voice Commands</text><text x="582" y="638" font-size="22" fill="#ffffff" font-weight="800" text-anchor="end">100</text><circle cx="66" cy="672" r="11" fill="#38bdf8"/><circle cx="92" cy="672" r="11" fill="#38bdf8"/><circle cx="118" cy="672" r="11" fill="#38bdf8"/><text x="158" y="680" font-size="20" fill="#ffffff" font-weight="700">Real-Time Assist</text><text x="582" y="680" font-size="22" fill="#ffffff" font-weight="800" text-anchor="end">120</text>
+    <line x1="48" y1="792" x2="582" y2="792" stroke="#ffffff" stroke-opacity="0.2"/>
+    <text x="48" y="820" font-size="15" fill="#cbd5e1">WEAKNESS <tspan fill="#ffffff" font-weight="700">NOISY ROOMS ×2</tspan></text>
+    <text x="250" y="820" font-size="15" fill="#cbd5e1">RESISTANCE <tspan fill="#ffffff" font-weight="700">BOILERPLATE −30</tspan></text>
+    <text x="582" y="820" font-size="15" fill="#cbd5e1" text-anchor="end">RETREAT <tspan fill="#ffffff" font-weight="700">●</tspan></text>
+    <text x="48" y="852" font-size="13.5" fill="#94a3b8">Illus. Damoqles Studio</text>
+    <text x="582" y="852" font-size="13.5" fill="#94a3b8" text-anchor="end">VG-004 ★</text>
+    <rect x="0" y="0" width="630" height="880" fill="url(#shine)" class="shineMove" opacity="0.55"/>
+  </g>
+</svg>
