@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Gym badges — certifications">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" width="1200" height="610" role="img" aria-label="Gym badges — certifications">
   <defs>
     <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff8a8a"/><stop offset="18%" stop-color="#ffb86b"/><stop offset="36%" stop-color="#f9e784"/><stop offset="54%" stop-color="#8ef0b3"/><stop offset="72%" stop-color="#7dd3fc"/><stop offset="88%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#f9a8d4"/></linearGradient>
     <linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#171233"/><stop offset="100%" stop-color="#0b0820"/></linearGradient>
     <style>.t { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }</style>
   </defs>
-  <rect x="4" y="4" width="1192" height="552" rx="30" fill="url(#page)"/>
-  <rect x="4" y="4" width="1192" height="552" rx="30" fill="none" stroke="url(#rainbow)" stroke-width="4"/>
+  <rect x="4" y="4" width="1192" height="602" rx="30" fill="url(#page)"/>
+  <rect x="4" y="4" width="1192" height="602" rx="30" fill="none" stroke="url(#rainbow)" stroke-width="4"/>
   <text x="600" y="80" class="t" font-size="42" font-weight="800" text-anchor="middle" fill="url(#rainbow)">GYM BADGES</text>
   <text x="600" y="118" class="t" font-size="18" letter-spacing="3" text-anchor="middle" fill="#e9d5ff" font-weight="600">EIGHT BADGES · LEAGUE QUALIFIED</text>
 
