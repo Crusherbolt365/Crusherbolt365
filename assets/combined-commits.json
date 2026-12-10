@@ -4,26 +4,26 @@
   "start_year": 2026,
   "end_year": 2026,
   "cutover_date": "2026-07-17",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "old": {
     "username": "Crusherbolt",
     "contributions": 219
   },
   "new": {
     "username": "Crusherbolt365",
-    "contributions": 203
+    "contributions": 247
   },
   "totals": {
-    "contributions": 422,
-    "public_commit_contributions": 73,
-    "restricted_contributions": 300
+    "contributions": 466,
+    "public_commit_contributions": 77,
+    "restricted_contributions": 339
   },
   "years": [
     {
       "year": 2026,
-      "contributions": 422,
-      "public_commits": 73,
-      "restricted_contributions": 300,
+      "contributions": 466,
+      "public_commits": 77,
+      "restricted_contributions": 339,
       "old": {
         "username": "Crusherbolt",
         "contributions": 219,
@@ -32,9 +32,9 @@
       },
       "new": {
         "username": "Crusherbolt365",
-        "contributions": 203,
-        "public_commits": 20,
-        "restricted_contributions": 141
+        "contributions": 247,
+        "public_commits": 24,
+        "restricted_contributions": 180
       }
     }
   ]
