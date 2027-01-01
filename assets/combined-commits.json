@@ -1,40 +1,40 @@
 {
   "schema_version": 2,
   "metric": "github_contributions",
-  "start_year": 2026,
-  "end_year": 2026,
+  "start_year": 2027,
+  "end_year": 2027,
   "cutover_date": "2026-07-17",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "old": {
     "username": "Crusherbolt",
-    "contributions": 219
+    "contributions": 0
   },
   "new": {
     "username": "Crusherbolt365",
-    "contributions": 851
+    "contributions": 8
   },
   "totals": {
-    "contributions": 1070,
-    "public_commit_contributions": 109,
-    "restricted_contributions": 901
+    "contributions": 8,
+    "public_commit_contributions": 0,
+    "restricted_contributions": 8
   },
   "years": [
     {
-      "year": 2026,
-      "contributions": 1070,
-      "public_commits": 109,
-      "restricted_contributions": 901,
+      "year": 2027,
+      "contributions": 8,
+      "public_commits": 0,
+      "restricted_contributions": 8,
       "old": {
         "username": "Crusherbolt",
-        "contributions": 219,
-        "public_commits": 53,
-        "restricted_contributions": 159
+        "contributions": 0,
+        "public_commits": 0,
+        "restricted_contributions": 0
       },
       "new": {
         "username": "Crusherbolt365",
-        "contributions": 851,
-        "public_commits": 56,
-        "restricted_contributions": 742
+        "contributions": 8,
+        "public_commits": 0,
+        "restricted_contributions": 8
       }
     }
   ]
